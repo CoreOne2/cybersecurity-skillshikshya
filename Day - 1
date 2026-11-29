@@ -7,10 +7,10 @@ Threat / Vulnerability / Risk
 A person in zoo with a small fence against a tiger => Threat = Tiger , Vulnerability = Person , Risk = Person can fall from small fence to Tiger
 
 Types of Attack 
-Phising 
-Malware 
-Ransome 
-Brute force
-DDOS
-MITM
+• Phishing: Fake messages or sites that trick you into giving up sensitive info.
+• Malware: Harmful software designed to steal data or damage your device.
+• Ransomware: Malware that locks your files and demands money to unlock them.
+• Brute Force: Rapidly guessing passwords until the right one works.
+• DDoS: Flooding a server with fake traffic to crash a website or service.
+• MITM: Secretly eavesdropping on or altering data sent between two parties.
 
