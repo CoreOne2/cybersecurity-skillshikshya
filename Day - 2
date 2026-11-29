@@ -1,0 +1,19 @@
+Security Domains 
+
+Network Security : Securing ports , portal etc 
+End Point : PC /Laptops is a endpoint of an network so securing it
+Application : Securing apps , website etc 
+Cloud : Data stored in cloud such as Azure , Cloud so securing it 
+Identity Management ; work as a bank such as identification management and authorization
+SOC Operations : blue team that helps to avoid attacks as well as defend the network and systems 
+
+Network Basics 
+IP address : unique number set by system or router to connect on a network , source , destination , public / private IP
+DNS : translate name to IP address { user request for youtube.com which is a name , if its on cache it loads if not then request sent to DNS return and open the Youtube in chrome } / ort : 53
+HTTP / HTTPS : secure web communication { HHTPS SAFER } / port HTTP : 443 , HTTPS : 80  
+TCPP / UDP : connection based / connection less medium of data transfer / realible , unrealible 
+Nmap : scan which port is open and what opertaions are its doing  
+SSH : Secure remote access to another PC but if its old version it can be hackable 
+Ports : a numbered door on a computer or server that lets specific programs send and receive data
+
+** port numbers can be changed **
