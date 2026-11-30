@@ -17,3 +17,13 @@ SSH : Secure remote access to another PC but if its old version it can be hackab
 Ports : a numbered door on a computer or server that lets specific programs send and receive data
 
 ** port numbers can be changed **
+
+Key Security Principles 
+1. Least privilege
+2. defense in depth ( layers of defense / firewall , SOC )
+3. zero trust
+4. Autehntication vs Authorize
+
+MAC Address : unique number for device from manufacture for identifyer
+
+Sync / Ack packages : 3 way handshake connection ( SYNC : user send unique packet with initial sequence number , SYNC/ACK : server acknowlede the request with sharing its initial sequence number , ACK : clent send ack packet to confirm server sequence number and establish a connection )
