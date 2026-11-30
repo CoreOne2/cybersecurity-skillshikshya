@@ -6,3 +6,5 @@ UDP : User Datagram Protocol
 Router : connect network  to internet / internet distribution
 
 Switch ( VLAN ) : Mac address , network segmentation & connect device inside local network 
+
+Firewall : check data , filters & control outgoing / in going traffic , we can set rule such as rate based upon time / system based such as if no SSH in system and if SSH is requested reject it
