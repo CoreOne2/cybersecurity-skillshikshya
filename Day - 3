@@ -9,4 +9,4 @@ Switch ( VLAN ) : Mac address , network segmentation & connect device inside loc
 
 Firewall : check data , filters & control outgoing / in going traffic , we can set rule such as rate based upon time / system based such as if no SSH in system and if SSH is requested reject it
 
-![MFA Diagram](./mfa.png)
+![MFA Diagram](./OSI-Model-Layers-1.jpg)
