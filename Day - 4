@@ -10,3 +10,15 @@ CIDR : Shorthand notation (like /24)
 Network address : The first IP address in a subnet (all host bits set to 0) used to identify the network itself.
 Broadcast address : The last IP address in a subnet (all host bits set to 1) used to send data to every device on that network simultaneously.
 Subnet mask : A 32-bit number (like 255.255.255.0) that separates an IP address into its network and host portions.
+
+VLAN ( Virtual Local Area Network )
+split one physical network to several separate network with use of software rather than using hardware etc 
+
+VLAN Uses 
+1. better security
+2. less traffic 
+3. cost effective 
+
+VLAN Example 
+VLAN 10 : keep device private / safeguard private data such as phone / PC 
+VLAN 20 : avoid being spyed such as bulb , CCTV , Smart TV
