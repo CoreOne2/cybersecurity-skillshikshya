@@ -5,3 +5,8 @@ Advantages of subnetting
 2.improve security
 3.easier network management
 4.efficient IP use
+
+CIDR : Shorthand notation (like /24)
+Network address : The first IP address in a subnet (all host bits set to 0) used to identify the network itself.
+Broadcast address : The last IP address in a subnet (all host bits set to 1) used to send data to every device on that network simultaneously.
+Subnet mask : A 32-bit number (like 255.255.255.0) that separates an IP address into its network and host portions.
