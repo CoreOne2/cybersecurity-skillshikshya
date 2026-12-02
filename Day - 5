@@ -1,3 +1,9 @@
+IP Addressing Concepts
+
+Public :  8.8.8.8 , 1.1.1.1 ( assigned by ISP )
+
+Private : 10.0.0.0 - 10.255.255.255/8 , 172.16.0.0 - 172.31.255.255/12 , 192.168.0.0 - 192.168.255.255/16 IP range
+
 VPN = Tunnel where encrypted data are passed *encrypted data are go through encapsulation while sending through tunnel/VPN*
 
 Static : manually configured , remain same until changed , use for server , routers , printers , firewalls
