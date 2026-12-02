@@ -29,3 +29,14 @@ ping <host>
 
 Network Analysis : tracert <host> , nslookup
 
+CENTRI TASK
+
+• Protocol used over port 3942: SSDP
+• IP address of the host pinged twice: 8.8.4.4
+• Number of DNS query response packets captured: 90
+• IP address of the host which sent the most bytes: 115.178.9.18
+• WebAdmin password: sbt123
+• Version number of the attacker’s FTP server: 1.5.5
+• Port used to gain access to the victim Windows host: 8081
+• Name of the confidential file on the Windows host: Employee_Information_CONFIDENTIAL.txt
+• Name of the log file created at 4:51 AM on the Windows host: LogFile.log
