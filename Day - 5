@@ -23,3 +23,9 @@ Operating System
 Kernel : core of OS that manages CPU scheduling , memory , hardware drivers , process lifestyle
 
 windows , linux , macOS
+
+Windows CMD commands : cd .. , cd , mkdir , cls , cd / , rmdir , echo , type , del/ren , whoami , hostname , systeminfo , ipconfig , ipconfig/all , ipconfig/flushdns , ipconfig/renew ,
+ping <host>
+
+Network Analysis : tracert <host> , nslookup
+
