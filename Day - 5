@@ -18,3 +18,8 @@ DORA : Discover Offer Request Acknowledge ( responsible for working of DHCP / ba
 
 NAT : Network Address Translations / translate Private IP to Public IP before traffic leaves for internet , router keeps a translations table to route response back correctly ( static as a public IP )
 
+Operating System
+
+Kernel : core of OS that manages CPU scheduling , memory , hardware drivers , process lifestyle
+
+windows , linux , macOS
