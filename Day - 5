@@ -1,0 +1,7 @@
+VPN = Tunnel where encrypted data are passed *encrypted data are go through encapsulation while sending through tunnel/VPN*
+
+Static : manually configured , remain same until changed , use for server , routers , printers , firewalls
+
+Dynamic : automatically assigned by DHCP , may change over time , used for laptop , desktops , phones
+
+Rule of Thumb : if device need permanent , predictable address use static , for general end use dynamic
