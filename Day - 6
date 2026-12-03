@@ -3,3 +3,11 @@ Windows CMD for network
 • netsh wlan show profiles: Lists all saved Wi-Fi profiles on the PC (not just the one currently connected).
 • netsh wlan show profile name="WiFiName": Shows details for a specific saved profile, though it hides the password by default (write name="WiFiName" without extra spaces around =).
 • netsh wlan show profile name="WiFiName" key=clear: Shows the profile's details plus the plain-text Wi-Fi password
+
+Event Viewer : tool to read system logs (4624 : login event id ) / log clear is also a threat 
+
+Security Logs : track login / log off events
+
+System Logs : record OS level errors
+
+Application Logs : record application logs
