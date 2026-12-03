@@ -1,6 +1,6 @@
 CIA Triad 
 Confidentiality = Keep data secret.
-Integrity = Keep data accurate. Example : Hashing 
+Integrity = Keep data accurate. Example : Hashing - hash a data and compare it later to maintain integrity
 Availability = Keep data accessible.
 
 Threat / Vulnerability / Risk
