@@ -14,7 +14,7 @@ HTTP / HTTPS : secure web communication { HHTPS SAFER } / port HTTP : 443 , HTTP
 TCPP / UDP : connection based / connection less medium of data transfer / realible , unrealible 
 Nmap : scan which port is open and what opertaions are its doing  
 SSH : Secure remote access to another PC but if its old version it can be hackable 
-Ports : a numbered door on a computer or server that lets specific programs send and receive data
+Ports : a numbered door on a computer or server that lets specific programs send and receive data , number assign to a service so it don't collide with other as well as it can be changable per need 
 
 ** port numbers can be changed **
 
