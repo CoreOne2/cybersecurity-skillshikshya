@@ -11,3 +11,9 @@ Security Logs : track login / log off events
 System Logs : record OS level errors
 
 Application Logs : record application logs
+
+Linux : Kernel not a full OS (core that manages hardware , processes , drivers) , Open source , community driven (millions of contributors , transparent development) , Distribution (different flavors built around same kernel)
+ > used on servers
+
+Red Hat Based Distros ( RHEL , Fedora , CentOS / AlmaLinux / Rocky )
+Arch Based Distros ( Arch Linux , Manjaro , EndeavourOS )
