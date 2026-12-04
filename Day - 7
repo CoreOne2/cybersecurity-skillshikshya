@@ -33,3 +33,9 @@ pwd: present working directory
 
  NETWORK ANALYSIS
 * nslookup url.com
+
+vim (A CLI notepad )
+  vim name.txt:
+  press I for insert
+  :w to write the written files
+  :q to quit vim
