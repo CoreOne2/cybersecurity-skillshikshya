@@ -30,3 +30,6 @@ pwd: present working directory
 * ip addr: Modern standard works all time
 * ifconfig: Shows IP detail (Requires installing net-tools)
 * ping example.com: Shows network traffics info, check if the target is on or not
+
+ NETWORK ANALYSIS
+* nslookup url.com
