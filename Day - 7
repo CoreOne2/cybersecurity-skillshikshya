@@ -1,0 +1,13 @@
+LINUX BASIC COMMANDS
+pwd: present working directory
+* ls, dir : Shows list of files, folders available in system
+* ls -l: list with detailss
+* ls -a: Shows hidden file
+* ls -la: Shows all details
+* cd: Directs in specific folder
+* clear or CTRL+L: Clear terminal screen
+* mkdir (Name): Creates folder
+* mkdir -p: creates folder inside folder and folder
+* cd .. : for 1 step back
+* cd / : For default path 
+* rm: delete file such as .txt , .pptx etc
