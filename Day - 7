@@ -11,3 +11,16 @@ pwd: present working directory
 * cd .. : for 1 step back
 * cd / : For default path 
 * rm: delete file such as .txt , .pptx etc
+
+* rmdir name: Remove specific folder that is empty
+* rm -r: removes folder and contains
+* rm -rf: Force delete folders
+* mousepad NAME: Notepad for linux that can open text files directly into notepad
+* grep "word" file name: Works as find  
+* touch Name.txt: Add a new text files cmd
+* cat: Reads the file text and display in CMD
+* echo: Print something you typed in cmd
+* echo "Type something" > Name.txt : Creates txt file with entered data
+* echo "Type something" >> Name.txt : Add extra text in files where text already exists
+
+
