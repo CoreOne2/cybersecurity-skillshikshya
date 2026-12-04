@@ -23,4 +23,10 @@ pwd: present working directory
 * echo "Type something" > Name.txt : Creates txt file with entered data
 * echo "Type something" >> Name.txt : Add extra text in files where text already exists
 
-
+* rm Name.txt: deletes files permanently
+* mv Name.txt Newname.txt: Linux uses mv (move) for both moving and renaming files/folders
+* uname -a: shows kernel/architecture info
+* hostnamectl: Gives a clean summary of OS, kernel, and host name
+* ip addr: Modern standard works all time
+* ifconfig: Shows IP detail (Requires installing net-tools)
+* ping example.com: Shows network traffics info, check if the target is on or not
