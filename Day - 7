@@ -39,3 +39,11 @@ vim (A CLI notepad )
   press I for insert
   :w to write the written files
   :q to quit vim
+
+ping ---- / ping -c = ping 4 times ( ctrl + z for end ping )
+
+NAT : Convert private to public network
+
+Bridge Adapter : mkae bridge for outer network to VM / Linux
+
+Host only Adapter : gives every VM different IP
