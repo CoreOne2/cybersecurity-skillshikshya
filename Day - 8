@@ -3,3 +3,7 @@ sudo = temporary grants root access to restrict files
 cat = read content of file and print at terminal
 
 shadow = path where linux save encrypted iser password / acc expiration details 
+
+READ ( R ) = 4
+WRITE ( W ) = 2
+EXECUTE ( X ) = 1 *chmod convert*
