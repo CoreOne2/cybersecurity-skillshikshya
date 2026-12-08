@@ -1,1 +1,5 @@
+sudo = temporary grants root access to restrict files 
 
+cat = read content of file and print at terminal
+
+shadow = path where linux save encrypted iser password / acc expiration details 
