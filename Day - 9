@@ -16,3 +16,10 @@ Cron Job
 schedule command or script entry in crontab / schedule expression with executable commands
 
 Example : daily backup at 7:00am / Hourly log clean up
+
+* * * * * : cron syntax command 
+1st * : Minute ( 0 - 59 )
+2nd * : Hour ( 0 - 23 )
+3rd * : Day of Month ( 1 - 31 )
+4th * : Month ( 1 - 12 )
+5th * : Day of Week ( 0 - 7 )
