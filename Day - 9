@@ -3,3 +3,7 @@ Automating repetitive task using system scheduler
 
 Cron 
 time basaed job scheduler that run on most unix like system
+
+Automation : remove manaul repetation
+Security : schedule integrity checks / scans
+Operations : automate monitoring checks 
