@@ -7,3 +7,8 @@ time basaed job scheduler that run on most unix like system
 Automation : remove manaul repetation
 Security : schedule integrity checks / scans
 Operations : automate monitoring checks 
+
+cron syntax 
+crontab - l : show any crontab list
+crontab - e : edit the same list 
+
