@@ -14,3 +14,7 @@ Example : shipping container / isolated , standarized and portable
 • docker ps -a: Lists all containers on your machine (both running and stopped).
 • docker rm <container>: Deletes a stopped container (use docker rm -f <container> to force-delete a running one).
 • docker rmi <image>: Deletes a local image (the image cannot be in use by any container).
+
+-- use sudo if not run the syntax --
+
+Syntax : sudo docker run -d -p 8080:80 nginx
