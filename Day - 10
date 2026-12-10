@@ -18,3 +18,7 @@ Example : shipping container / isolated , standarized and portable
 -- use sudo if not run the syntax --
 
 Syntax : sudo docker run -d -p 8080:80 nginx
+ -d : detached / run in background
+ -p : port
+ 8080 : own assigned IP
+ 80 actual port used by nginx
