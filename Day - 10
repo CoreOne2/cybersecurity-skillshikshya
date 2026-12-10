@@ -1,0 +1,7 @@
+Docker 
+tools that build image and run container ( environment shift issue fixed by docler by sharing full package that sets environment and run smoothly )
+
+Container 
+lightweight self contained package that bundles code , run time , libraries etc so software run predictably across environment
+
+example : shipping container / isolated , standarized and portable
