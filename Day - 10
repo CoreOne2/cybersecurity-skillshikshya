@@ -4,4 +4,13 @@ tools that build image and run container ( environment shift issue fixed by docl
 Container 
 lightweight self contained package that bundles code , run time , libraries etc so software run predictably across environment
 
-example : shipping container / isolated , standarized and portable
+Example : shipping container / isolated , standarized and portable
+
+• docker pull <image>: Downloads an image from Docker Hub to your machine.
+• docker images: Lists all Docker images currently stored locally on your machine.
+• docker run -d -p <host_port>:<container_port> <image>: Creates and starts a container in the background (-d) and maps a port on your machine to a port inside the container (-p).
+• docker ps: Lists only currently running containers.
+• docker stop <container>: Gracefully stops a running container.
+• docker ps -a: Lists all containers on your machine (both running and stopped).
+• docker rm <container>: Deletes a stopped container (use docker rm -f <container> to force-delete a running one).
+• docker rmi <image>: Deletes a local image (the image cannot be in use by any container).
