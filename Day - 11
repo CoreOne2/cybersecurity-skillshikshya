@@ -21,3 +21,6 @@ Bitstream to Hidden Data ( hard drive & Pen drive convert into image )
 # Hashing in Kali
 MD5 : secure but not as SHA , fast
 SHA : secure because of more bit , only a bit slow than MD5 
+
+Encryption : lock a file / Hashing : take out extra character of file 
+
