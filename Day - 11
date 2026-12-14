@@ -11,3 +11,10 @@ Documentation: Maintaining a strict chain-of-custody log and recording every act
 Analysis: Examining and correlating extracted artifacts—such as browser history, logs, and timestamps—to reconstruct events and draw objective conclusions.
 
 Systematic Approach : Legal authority -> Documentation -> Acquisition -> Analysis -> Reporting 
+
+Bitstream to Hidden Data ( hard drive & Pen drive convert into image )
+1. Bitstream Imaging ( Recover delete file )
+2. Hash verification ( MD5 / SHA1 )
+3. Data Craving 
+4. Timeline Analysis
+
