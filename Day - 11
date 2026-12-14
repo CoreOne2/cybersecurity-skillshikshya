@@ -27,3 +27,12 @@ Encryption : lock a file / Hashing : take out extra character of file
 Use of MD5 / SHA Code 
 String ----- ( only extract strings or hidden stuffs )
 Cat ------ ( extract everything unnecessary characters ) 
+
+ACPO Principle
+Principle 1 (No Data Alteration): No action taken by law enforcement or investigators should ever change data on a device that may subsequently be relied upon in court.
+
+Principle 2 (Competent Access): If accessing original data is unavoidable, it must only be done by a person competent to do so and able to explain the relevance and implications of their actions.
+
+Principle 3 (Audit Trail): A complete record of all processes applied to digital evidence must be created and preserved so an independent third party can repeat them and reach the same result.
+
+Principle 4 (Overall Responsibility): The person in charge of the investigation has overall responsibility for ensuring that the law and these principles are adhered to.
