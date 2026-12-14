@@ -24,3 +24,6 @@ SHA : secure because of more bit , only a bit slow than MD5
 
 Encryption : lock a file / Hashing : take out extra character of file 
 
+Use of MD5 / SHA Code 
+String ----- ( only extract strings or hidden stuffs )
+Cat ------ ( extract everything unnecessary characters ) 
