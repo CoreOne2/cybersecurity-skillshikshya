@@ -18,3 +18,6 @@ Bitstream to Hidden Data ( hard drive & Pen drive convert into image )
 3. Data Craving 
 4. Timeline Analysis
 
+# Hashing in Kali
+MD5 : secure but not as SHA , fast
+SHA : secure because of more bit , only a bit slow than MD5 
