@@ -1,2 +1,12 @@
 Digital Forensics 
 Mobile Evidence / Storage media / Network Traces ( using Wireshark )
+
+Why matters 
+Preservation of Evidence: Securing devices and creating exact bit-by-bit forensic images (using write-blockers and cryptographic hashes) to prevent data alteration or contamination.
+
+Identification & Extraction: Locating relevant storage media and systematically recovering active, hidden, or deleted files and metadata without modifying the source.
+
+Documentation: Maintaining a strict chain-of-custody log and recording every action taken to prove the evidence's integrity and admissibility in court.
+
+Analysis: Examining and correlating extracted artifacts—such as browser history, logs, and timestamps—to reconstruct events and draw objective conclusions.
+
