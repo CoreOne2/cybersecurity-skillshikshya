@@ -1,2 +1,10 @@
 Steganography : the practice of hiding secret information inside an ordinary file, message, or object so that its presence goes unnoticed.
 ( You take a cover medium—like a photo, audio clip, video, or text—and embed payload data inside it. )
+
+How :
+1. Covert Data Hiding ( embed secret inside normal files like images , audio , video without altering appearance )
+
+2. Undetectable Communication ( required standard analysis tools )
+
+3. Security through Obscurity ( conceals at a point provoding additional layer of security )
+
