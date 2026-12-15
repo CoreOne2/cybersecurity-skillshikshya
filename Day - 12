@@ -8,5 +8,13 @@ How :
 
 3. Security through Obscurity ( conceals at a point provoding additional layer of security )
 
-Application / Use case : Secure Communication , Digital Watermark , Military Intelligence , Malicious Use
+Application / Use case 
+
+Secure Communication : Allows journalists, whistleblowers, or everyday users to exchange sensitive messages inside ordinary files (like social media photos or emails) without drawing attention or triggering censorship blocks.
+
+Digital Watermark : Embeds invisible copyright notices, creator IDs, or tracking tags inside images, audio, and video files.
+
+Military Intelligence : Enables covert field reporting and classified data transfer where even knowing a message was sent would compromise an operation.
+
+Malicious Use : Attackers hide malicious code, ransomware payloads, or Command-and-Control (C2) instructions inside innocent-looking images, PDFs, or web ads.
 
