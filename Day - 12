@@ -22,5 +22,5 @@ Encryption : file can be readable with pass key
 
 Syntax Used ( Stgehide / Stegeseek )
 
-Stegehide : Extract hidden data from various file format 
-Stegeseek : automated detection and cracking tools that use password disctionaries to find and extract hidden data from steganographic files 
+Stegehide : Extract hidden data from various file format / (steghide embed -cf cover.jpg -ef secret.txt)
+Stegeseek : automated detection and cracking tools that use password disctionaries to find and extract hidden data from steganographic files / (steghide extract -sf cover.jpg)
