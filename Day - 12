@@ -18,3 +18,9 @@ Military Intelligence : Enables covert field reporting and classified data trans
 
 Malicious Use : Attackers hide malicious code, ransomware payloads, or Command-and-Control (C2) instructions inside innocent-looking images, PDFs, or web ads.
 
+Encryption : file can be readable with pass key 
+
+Syntax Used ( Stgehide / Stegeseek )
+
+Stegehide : Extract hidden data from various file format 
+Stegeseek : automated detection and cracking tools that use password disctionaries to find and extract hidden data from steganographic files 
