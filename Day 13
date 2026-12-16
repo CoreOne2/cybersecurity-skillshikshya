@@ -7,3 +7,5 @@ Features : Disk imaging , Preview Files , File Recovery , Image Mounting , Hash 
 
 Supported image formats 
 ( RAW dd - bit by bit / E01 EnCase - compressed / AFF - support compressed & bit by bit / SMART - split image format )
+
+Why matters : Data Integrity , Legal Investigations , Incident Response , Chain of Custody
