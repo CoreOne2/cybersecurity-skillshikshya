@@ -4,3 +4,6 @@ Digital Forensics Imaging Tool by Access Data (like creating a virtual pendrive)
 -> Acquire and preview digital evidence , Lightweight / UI Friendly , View fiels without altering originals , support multiple evidece formats
 
 Features : Disk imaging , Preview Files , File Recovery , Image Mounting , Hash Generation
+
+Supported image formats 
+( RAW dd - bit by bit / E01 EnCase - compressed / AFF - support compressed & bit by bit / SMART - split image format )
