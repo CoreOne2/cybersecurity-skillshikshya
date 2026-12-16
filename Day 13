@@ -11,9 +11,22 @@ Supported image formats
 Why matters : Data Integrity , Legal Investigations , Incident Response , Chain of Custody
 
 Process for operating FTK Imager :
+
 Create Disk Image
+
 Physical Drive
+
 Choose USB Device & Finish
+
 Add RAW & next
+
 Case number / Evidence number / Unique Description / Examiner / Notes fill up random
+
 Image Destination Folder / Image Filename  fill up , fragment 0 and create / start
+
+Add evidence item
+
+image file select& next , choose it and finish
+
+open every path
+
