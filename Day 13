@@ -30,3 +30,7 @@ image file select& next , choose it and finish
 
 open every path
 
+Syntax : 
+1.sudo apt install foremost -y ( install )
+2.foremost -i 001 file -o folder name ( read the 001 file and then create folder acc to the file type )
+3.thunar ( launching file / folder created )
