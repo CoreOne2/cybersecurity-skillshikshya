@@ -21,3 +21,13 @@ Type of Ethical Hacking / Hacker
 # White hat : ethical hacker ( have permission ) / improve security / authorized pen test
 # Black hat : no permission hacker / malicious intetnt / stealing data
 # Grey hat : middleman ( unauthorized hacker that find vulnerability and may not intend to harm )
+
+Ethical Hacking Methodology
+
+Reconnaissance ( recon ) : understand target environment before testing begain / Identify Domain & IP (map digital footprint) / Discover Technologies (find what software & hardware or framework are used) / Gather OSINT (collect publicly available info from social media , job posting & public records ) open soucre intelligence
+ 
+Scanning : scan to identify attack surfaces / port scan / vulnerability scan ( weakness scan ) / OS detection ( identify OS ) / Network Mapping ( visualize network topology )
+
+Gaining Access : exploit vulnerability , test weakness ( weak passwords , application weakness , vulnerable services )
+
+Maintaining Access : maintaining the access by persistence / persist inside the system ( backdoor - route where we can access easily inside the system without the owner know about it to maintain persistence )
