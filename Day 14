@@ -39,3 +39,12 @@ $ Analysis : evaluate each vulnerability / what was found / how serious is it / 
 $ Cleanup : remove all test accounts , tools , files and restore any config change made during test to leave environment as found
 
 $ Reporting : deliver report / add scope / add tool used / add vulnerability accordind to risk level / recommend remedation steps ( add which patch to add etc )
+
+# Teams in Ethical Hacking
+
+# Red Team : simulate real time attacks / find vulnerability through offensive testing / exploits weakness to prove impact / use pen test tools & techniques
+
+# Blue Team : Defend org in real time / detects and responds threats / fix weaknesses identify by red team / use SIEM , EDR & firewalls
+
+# Purple Team : collaborative approach that unites Red and Blue Teams / Read attacks , Blue detects , Security improves , Both share
+
