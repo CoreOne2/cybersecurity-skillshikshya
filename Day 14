@@ -16,3 +16,8 @@ improves security posture : patch the vulnerability and improve the system
 
 # VAPT Testing : Vulnerability Assessment Penetration Testing / # ISO Team #NESSUS #openvas #aquinitics
 
+Type of Ethical Hacking / Hacker
+
+# White hat : ethical hacker ( have permission ) / improve security / authorized pen test
+# Black hat : no permission hacker / malicious intetnt / stealing data
+# Grey hat : middleman ( unauthorized hacker that find vulnerability and may not intend to harm )
