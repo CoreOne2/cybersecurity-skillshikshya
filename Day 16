@@ -18,3 +18,19 @@ nmap : scanning tool / network discovery , port scanning , service detection , o
 # icnp traffic blocked = no ping but with nmap without ping we can scan 
 
 why security teams rely on nmap : network discovery / vulnerability assessment / incident response ( quick identify ) / compliance audits ( verify firewalls rules / doc network infrastructure )
+
+-> Basic scan : 
+
+nmap "metasploit ip address" 
+target scam = nmap "metasploit ipaddress /24 (check ip within range)" 
+range scan nmap "metasploit ipaddress - 200 
+nmap ip address - v (status findout) 
+nmap ipaddress --stats-every 0.01m or nmap ipaddress/24 --stats-every 0.01m
+
+nmap -sn ipaddress ( host discovery says its on or not )
+nmap -p ipaddress ( discover port )
+nmap -p- ip address ( show each and every port )
+nmap -sS ( half open / stealth and fast )
+nmap -sT full tcp handshake / logged / more reliable
+
+common ( -p 1-1000 first 1000 ports / -p 80,443 web service / -p-- all 65,535 ports )
