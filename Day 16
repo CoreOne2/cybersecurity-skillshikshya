@@ -8,3 +8,5 @@ scanning & auxiliary tools ( scanning network / host etc )
 attack automation ( set target and attack automatically )
 
 Metasploit table 2 : made for being hacked for security training and pen test process and its vulnerable for attack training , safe environment , real world scenario 
+
+Common Vulnerability : weak network services / outdated software / configuration issue / privilege escalation 
