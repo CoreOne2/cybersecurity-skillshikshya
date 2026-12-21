@@ -7,7 +7,6 @@ Data stored on storage media
 Explanation: Persistent data is data that is stored physically on a medium such as a hard drive or USB.
 
  
-
 Question 2: Volatile Data refers to:
 
 Data that can be lost if a system is powered off
@@ -15,7 +14,6 @@ Data that can be lost if a system is powered off
 Explanation: Volatility data is data that can be lost under certain circumstances, such as a system being powered off, or the memory space being reallocated.
 
  
-
 Question 3: What should occur to ensure that the original evidence and any copies are completely identical?
 
 File hashing
@@ -23,7 +21,6 @@ File hashing
 Explanation: Even the smallest change to the input file will result in a change to the resulting hash value. This means that it is impossible to alter a file without changing the associated hash value, which makes it very easy to prove (or disprove) the authenticity of a piece of digital evidence.
 
  
-
 Question 4: Can digital evidence be collected without authorization or a warrant?
 
 No
@@ -31,7 +28,6 @@ No
 Explanation: In 99% of cases, a warrant must be provided to collect digital evidence from a person of interest devices.
 
  
-
 Question 5: Recently, the following evidence categories have been used in court; internet browsing history, ATM transactions, instant messaging conversations, and GPS tracking, true or false?
 
 True
