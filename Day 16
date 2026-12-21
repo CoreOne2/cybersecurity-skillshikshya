@@ -1,1 +1,8 @@
 Metasploit : industry standard pen test tool with thousands of exploits and payloads dev by Rapid7 , can be automated , simulate real world attacks 
+
+key features : 
+extensive exploit database 
+post exploitation modules ( execute commands )
+flexible payload generation (inject) 
+scanning & auxiliary tools ( scanning network / host etc )
+attack automation ( set target and attack automatically )
