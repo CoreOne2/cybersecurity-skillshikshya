@@ -14,3 +14,7 @@ Common Vulnerability : weak network services / outdated software / configuration
 Metasploit : attack tool / offensive security framework , contains exploits and payloads / execute attacks
 Metasploit2 : practice target / vulnerable machine / pre config with weakness / safe environmnet for testing 
 
+nmap : scanning tool / network discovery , port scanning , service detection , os fingerprinting
+# icnp traffic blocked = no ping but with nmap without ping we can scan 
+
+why security teams rely on nmap : network discovery / vulnerability assessment / incident response ( quick identify ) / compliance audits ( verify firewalls rules / doc network infrastructure )
