@@ -10,3 +10,7 @@ attack automation ( set target and attack automatically )
 Metasploit table 2 : made for being hacked for security training and pen test process and its vulnerable for attack training , safe environment , real world scenario 
 
 Common Vulnerability : weak network services / outdated software / configuration issue / privilege escalation 
+
+Metasploit : attack tool / offensive security framework , contains exploits and payloads / execute attacks
+Metasploit2 : practice target / vulnerable machine / pre config with weakness / safe environmnet for testing 
+
