@@ -10,3 +10,10 @@ nmap --script vuln target : give exact vulnerability
 #cve : CVE-2014-3566 / CVE-2014-3566 EXPLOIT , CVE-2007-6750 , CVE-2015-4000 , CVE-2011-2523
 
 #cvss score : status of vulnerability
+
+msfconsole
+msf > search ssh : SSH 
+msf > search vsfpd
+
+#RHOST : remote host 
+#LHOST : kali 
