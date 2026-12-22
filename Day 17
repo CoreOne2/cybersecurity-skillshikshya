@@ -1,0 +1,5 @@
+Various Nmap scan syntax
+
+nmap -sV target : service version detection 
+nmap -O target : give OS information
+nmap -sV -O -p target : multiple scan at once
