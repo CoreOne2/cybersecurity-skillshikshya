@@ -5,3 +5,4 @@ nmap -O target : give OS information
 nmap -sV -O -p target : multiple scan at once
 nmap -A target : aggressive scan mode
 nmap -sC target : run default script for common vulnerability
+nmap --script vuln target : give exact vulnerability
