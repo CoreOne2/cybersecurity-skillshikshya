@@ -4,3 +4,5 @@ Samba Access Example or any Port
  3. search it and show options for the exploit one
  4. add RHOST & LHSOT according to it then run
  5. finally run it and after the session end write ls to check the backdoor access 
+
+nc -l : listen command
