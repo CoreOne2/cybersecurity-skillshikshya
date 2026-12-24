@@ -51,3 +51,7 @@ read : WAAF decrypts HTTPS and read whole request
 compare : check attack patterns 
 decide : allow it or not 
 log : record it 
+
+#burpsuite
+Proxy use : use to change admin / password
+Repeater : resquest and response check within burpsuite then browser
