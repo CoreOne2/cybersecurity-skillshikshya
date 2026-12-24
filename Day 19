@@ -43,3 +43,11 @@ WAF bypass : security bypass to reach the webserver
 
 WAF vs Normal Firewall 
 WAF : web request / network overall request presented ( path , parameter , header , body , cookies )
+
+# hOW WAF works 
+
+receive : request reach WAF first not web server
+read : WAAF decrypts HTTPS and read whole request
+compare : check attack patterns 
+decide : allow it or not 
+log : record it 
