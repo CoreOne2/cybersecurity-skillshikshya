@@ -1,1 +1,5 @@
 #web basics and web attacks 
+
+> what happen when you open URL :
+
+DNS lookup (name turn to IP address) > TCP connection (connect address on port) > TLS handshake (both side aggress on key so traffic encrypted) > HTTP request (browser ask for page or sends data) attack happens here mostly > HTTP response (server replies with a status)
