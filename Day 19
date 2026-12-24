@@ -12,3 +12,11 @@ Method , Path & parameter , head , body
 
 > What a response look like 
 status code , head , body
+
+# method
+GET : ask smth from server (page / data)
+POST : send data to server (imphesys it as it get more attack)
+PUT : modify / replaces whole record with new one 
+PATCH : update only part of record
+DELETE : Remove a specific resource or record from the server.
+OPTIONS : Ask the server which HTTP methods and headers are allowed for a URL (commonly sent automatically by browsers as a CORS preflight check before cross-origin requests)
