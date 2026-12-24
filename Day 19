@@ -38,3 +38,8 @@ OPTIONS : Ask the server which HTTP methods and headers are allowed for a URL (c
 #WAF : web application firewall , sits right above the server and its rule based 
 
 user & attacker send request --> fire wall --> WAF check then allow or block --> Web server get allowed permission
+
+WAF bypass : security bypass to reach the webserver
+
+WAF vs Normal Firewall 
+WAF : web request / network overall request presented ( path , parameter , header , body , cookies )
