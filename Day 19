@@ -27,3 +27,10 @@ OPTIONS : Ask the server which HTTP methods and headers are allowed for a URL (c
 300-399 : redirect , go to another address 
 400-499 : client error
 500-599 : server error
+
+# what can be tempered
+> path or parameter : id = 1001 to 1002
+> method : POST to DELETE
+> Header : Mozilla 5.0 to Nessus
+> Cookie : role=user to admin
+> Hidden from field : price=500 to 1
