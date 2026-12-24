@@ -20,3 +20,10 @@ PUT : modify / replaces whole record with new one
 PATCH : update only part of record
 DELETE : Remove a specific resource or record from the server.
 OPTIONS : Ask the server which HTTP methods and headers are allowed for a URL (commonly sent automatically by browsers as a CORS preflight check before cross-origin requests)
+
+# Status Code 
+> 401 / 403 / 404 / 500
+200-299 : success , request worked
+300-399 : redirect , go to another address 
+400-499 : client error
+500-599 : server error
