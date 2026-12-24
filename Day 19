@@ -34,3 +34,7 @@ OPTIONS : Ask the server which HTTP methods and headers are allowed for a URL (c
 > Header : Mozilla 5.0 to Nessus
 > Cookie : role=user to admin
 > Hidden from field : price=500 to 1
+
+#WAF : web application firewall , sits right above the server and its rule based 
+
+user & attacker send request --> fire wall --> WAF check then allow or block --> Web server get allowed permission
