@@ -1,7 +1,7 @@
 DVWA Security Exploit 
 -> Security : low firstly
 
-Brute Force Attack ( Sniper Attack )
+# Brute Force Attack ( Sniper Attack )
 1. Login to DVWA 
 2. Click on Proxy thats send to Intruder
 3. Click the password and click to Add$
@@ -9,3 +9,12 @@ Brute Force Attack ( Sniper Attack )
 5. Click Start Attack 
 
 (it doesn't say what's the password but the password response received and length are unique compare to other ) 
+
+# Command Execution
+Process to run metasploit through kali
+
+-> ping free 
+1. add metasploit IP then submit 
+2. ping -c metasploit IP ;whoami
+
+( do in different browser )
