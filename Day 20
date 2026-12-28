@@ -1,2 +1,11 @@
 DVWA Security Exploit 
 -> Security : low firstly
+
+Brute Force Attack ( Sniper Attack )
+1. Login to DVWA 
+2. Click on Proxy thats send to Intruder
+3. Click the password and click to Add$
+4.Add worldlist to payload section 
+5. Click Start Attack 
+
+(it doesn't say what's the password but the password response received and length are unique compare to other ) 
