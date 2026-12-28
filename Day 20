@@ -18,3 +18,11 @@ Process to run metasploit through kali
 2. ping -c metasploit IP ;whoami
 
 ( do in different browser )
+
+# Command Injection
+reach OS command line so an attacker can run command on the server
+
+-> add syntax on meta 
+-> run nc -lvnp and posrt number to listen on kali 
+-> once submited checked kali with ls 
+
